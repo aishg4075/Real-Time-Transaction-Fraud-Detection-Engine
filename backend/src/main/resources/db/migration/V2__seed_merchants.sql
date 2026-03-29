@@ -1,0 +1,60 @@
+-- Seed 50 realistic merchant profiles across categories
+INSERT INTO merchants (merchant_id, name, category, country, city, avg_transaction, total_transactions, fraud_rate) VALUES
+('MCH001', 'MegaMart Groceries', 'grocery', 'USA', 'New York', 45.50, 125000, 0.0012),
+('MCH002', 'TechZone Electronics', 'electronics', 'USA', 'San Francisco', 299.99, 45000, 0.0089),
+('MCH003', 'JetAir Travels', 'travel', 'USA', 'Chicago', 450.00, 32000, 0.0156),
+('MCH004', 'QuickBite Restaurant', 'food', 'USA', 'Los Angeles', 22.00, 89000, 0.0008),
+('MCH005', 'LuxFashion', 'fashion', 'GBR', 'London', 185.00, 28000, 0.0234),
+('MCH006', 'GasNGo Fuel', 'gas', 'USA', 'Houston', 55.00, 98000, 0.0015),
+('MCH007', 'HealthPlus Pharmacy', 'pharmacy', 'USA', 'Phoenix', 35.00, 67000, 0.0009),
+('MCH008', 'StreamMax Entertainment', 'entertainment', 'USA', 'Seattle', 15.99, 156000, 0.0022),
+('MCH009', 'CloudSub Services', 'subscription', 'USA', 'Austin', 29.99, 88000, 0.0018),
+('MCH010', 'CryptoTrade Exchange', 'crypto_exchange', 'USA', 'Miami', 1500.00, 12000, 0.0456),
+('MCH011', 'FreshMart Organic', 'grocery', 'USA', 'Portland', 62.00, 78000, 0.0010),
+('MCH012', 'ElectroHub', 'electronics', 'USA', 'Denver', 189.00, 52000, 0.0078),
+('MCH013', 'SkyHigh Airlines', 'travel', 'GBR', 'London', 520.00, 41000, 0.0189),
+('MCH014', 'BurgerPalace', 'food', 'USA', 'Dallas', 18.50, 112000, 0.0006),
+('MCH015', 'TrendSetters', 'fashion', 'USA', 'New York', 120.00, 34000, 0.0198),
+('MCH016', 'PetroMax', 'gas', 'USA', 'Atlanta', 48.00, 87000, 0.0013),
+('MCH017', 'MediCare Plus', 'pharmacy', 'USA', 'Boston', 42.00, 54000, 0.0011),
+('MCH018', 'GameWorld', 'entertainment', 'USA', 'San Jose', 59.99, 43000, 0.0034),
+('MCH019', 'MonthlyBox', 'subscription', 'GBR', 'Manchester', 24.99, 65000, 0.0025),
+('MCH020', 'BitExchange Pro', 'crypto_exchange', 'SGP', 'Singapore', 2500.00, 8000, 0.0523),
+('MCH021', 'ValueGrocer', 'grocery', 'USA', 'Minneapolis', 38.00, 92000, 0.0008),
+('MCH022', 'GadgetStore', 'electronics', 'IND', 'Mumbai', 150.00, 38000, 0.0145),
+('MCH023', 'TravelBuddy', 'travel', 'ARE', 'Dubai', 680.00, 22000, 0.0212),
+('MCH024', 'PizzaExpress', 'food', 'GBR', 'London', 25.00, 95000, 0.0007),
+('MCH025', 'DesignerOutlet', 'fashion', 'IND', 'Delhi', 95.00, 29000, 0.0267),
+('MCH026', 'QuickFuel', 'gas', 'BRA', 'Sao Paulo', 40.00, 73000, 0.0089),
+('MCH027', 'WellnessRx', 'pharmacy', 'USA', 'Philadelphia', 55.00, 48000, 0.0014),
+('MCH028', 'CinemaPlus', 'entertainment', 'USA', 'Las Vegas', 22.00, 61000, 0.0028),
+('MCH029', 'FitnessPro Sub', 'subscription', 'USA', 'Charlotte', 39.99, 42000, 0.0020),
+('MCH030', 'WireTransfer Global', 'wire_transfer', 'NGA', 'Lagos', 3000.00, 5000, 0.0678),
+('MCH031', 'SuperSave Market', 'grocery', 'BRA', 'Rio de Janeiro', 30.00, 85000, 0.0045),
+('MCH032', 'SmartDevices', 'electronics', 'SGP', 'Singapore', 350.00, 31000, 0.0098),
+('MCH033', 'GlobeTrotter', 'travel', 'NGA', 'Abuja', 380.00, 15000, 0.0345),
+('MCH034', 'StreetEats', 'food', 'IND', 'Bangalore', 12.00, 134000, 0.0005),
+('MCH035', 'ChicBoutique', 'fashion', 'BRA', 'Sao Paulo', 78.00, 26000, 0.0289),
+('MCH036', 'FuelStop', 'gas', 'GBR', 'Birmingham', 52.00, 69000, 0.0017),
+('MCH037', 'PharmaDirect', 'pharmacy', 'ARE', 'Abu Dhabi', 45.00, 37000, 0.0023),
+('MCH038', 'LuckyBet Casino', 'gambling', 'GBR', 'London', 200.00, 18000, 0.0412),
+('MCH039', 'PremiumStream', 'subscription', 'USA', 'San Francisco', 19.99, 178000, 0.0016),
+('MCH040', 'CoinVault', 'crypto_exchange', 'NGA', 'Lagos', 5000.00, 3000, 0.0789),
+('MCH041', 'DailyNeeds Mart', 'grocery', 'IND', 'Chennai', 28.00, 102000, 0.0032),
+('MCH042', 'TechBargains', 'electronics', 'USA', 'Raleigh', 220.00, 47000, 0.0067),
+('MCH043', 'AirConnect', 'travel', 'BRA', 'Brasilia', 290.00, 28000, 0.0234),
+('MCH044', 'TastyBowl', 'food', 'USA', 'Nashville', 16.00, 76000, 0.0004),
+('MCH045', 'UrbanStyle', 'fashion', 'USA', 'Miami', 145.00, 33000, 0.0178),
+('MCH046', 'EcoFuel', 'gas', 'IND', 'Hyderabad', 35.00, 58000, 0.0056),
+('MCH047', 'HealthFirst', 'pharmacy', 'GBR', 'Edinburgh', 38.00, 44000, 0.0012),
+('MCH048', 'BetPro Sports', 'gambling', 'NGA', 'Lagos', 500.00, 9000, 0.0567),
+('MCH049', 'DataCloud Sub', 'subscription', 'ARE', 'Dubai', 49.99, 35000, 0.0034),
+('MCH050', 'QuickWire Send', 'wire_transfer', 'BRA', 'Sao Paulo', 2000.00, 7000, 0.0534);
+
+-- Seed default admin user (password: admin123)
+INSERT INTO user_accounts (username, email, password_hash, display_name, role)
+VALUES ('admin', 'admin@frauddetect.com', '$2a$12$fMLB0BjJtjazlxR1Q/.Yq.rQX8quBCCZj5KrlPVWSxvlsnrbHH./O', 'System Admin', 'ADMIN');
+
+-- Seed analyst user (password: analyst123)
+INSERT INTO user_accounts (username, email, password_hash, display_name, role)
+VALUES ('analyst1', 'analyst@frauddetect.com', '$2a$12$TrbH/B/mWBBHSV.uD92Cfe1rbhBm3ZxnnUfeq43vXWhUGKMHwIydO', 'Jane Analyst', 'ANALYST');

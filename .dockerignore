@@ -1,0 +1,8 @@
+dashboard/node_modules
+backend/.gradle
+backend/build
+ml/data
+ml/model
+ml/__pycache__
+.git
+*.log

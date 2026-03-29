@@ -1,0 +1,54 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+
+# Gradle
+backend/.gradle/
+backend/build/
+backend/out/
+.gradle/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+*~
+
+# Node
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.vite/
+
+# Python
+ml/__pycache__/
+ml/*.pyc
+ml/.venv/
+ml/venv/
+ml/data/*.csv
+ml/data/*.json
+ml/data/metrics.json
+ml/model/
+*.egg-info/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Docker
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ONNX model (generated, but we commit it for the backend)
+# ml/data/ artifacts are ignored, but backend/src/main/resources/models/ is committed
